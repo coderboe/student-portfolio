@@ -1,24 +1,15 @@
 # Student Portfolio
 
-## 📁 Project Structure
+A responsive, mobile-first portfolio for Coderboe. Built with HTML, CSS, and JavaScript; no framework or build step required.
 
- student-portfolio/
--    ├──README.md
--    ├── index.html  # Main page
--    └── assets/mainpage
-     -    ├── css/
-     -    │   └── style.css  
-     -    ├── images/
-     -    │   └── lu.jpg     
-     -    └── js/── main.js     
+## Features
+- Responsive layouts for phones, tablets, and desktop screens.
+- Accessible navigation, mobile menu, system light/dark theme, and persisted theme preference.
+- Existing profile photo and skill categories; selected public GitHub projects.
+- No placeholder email form or unverified CV download.
 
-## 🔧 Setup / How to run locally  
-If someone else (or future you) wants to clone and run your portfolio locally:
+## Local development
+Run `python3 -m http.server 8000` in the repository directory, then visit http://localhost:8000.
 
-```bash
-git clone https://github.com/coderboe/student-portfolio.git
-cd student-portfolio
-```
-
-## 📌 Live Site  
-Check out my portfolio site: [https://coderboe.github.io/student-portfolio](https://coderboe.github.io/student-portfolio/#home)
+## Live site
+https://coderboe.github.io/student-portfolio/
